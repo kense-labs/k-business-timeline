@@ -1,4 +1,4 @@
-namespace core;
+namespace business_timeline_core;
 
 import std;
 

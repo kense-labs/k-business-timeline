@@ -1,7 +1,7 @@
 namespace business_timeline;
 
 import std;
-import .internal.core;
+import .internal.business_timeline_core;
 
 struct Timeline {
     count: i64     = 0,
@@ -23,7 +23,7 @@ fn timeline_diagnostic(rc: i64) -> const u8[:] {
 
 fn append_event(tl: Timeline&, eid: i64, ts: i64) -> bool {
     if eid <= 0 || ts < 0 || tl.count >= 16 { return false; }
-    if core::has_ev(tl.eids[..], tl.count, eid) { return false; }
+    if business_timeline_core::has_ev(tl.eids[..], tl.count, eid) { return false; }
     let i = tl.count;
     tl.eids[i] = eid; tl.ts[i] = ts;
     tl.count = i + 1;
