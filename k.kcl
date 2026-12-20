@@ -1,6 +1,6 @@
 package {
     name = "business_timeline"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1900 K 业务事件时间线 (行业与生态 / 业务基础)"
