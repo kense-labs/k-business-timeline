@@ -1,6 +1,6 @@
 # k-business-timeline
 
-K1900 · 业务事件时间线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1900 · 业务事件时间线 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 业务事件时间线查询与幂等追加日志，按 event_id 去重写入后按时间窗 [t0, t1] 顺序统计事件数与最新事件。
 
@@ -11,7 +11,7 @@ K1900 · 业务事件时间线 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import business_timeline;`：
 
 ```sh
-k add kense-labs/k-business-timeline --version "^0.1.0"
+k add kense-labs/k-business-timeline --version "^0.1.1"
 k lock
 k audit
 ```
